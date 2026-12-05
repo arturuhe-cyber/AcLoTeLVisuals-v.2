@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "aclotelvisuals",
+  "version": "${version}",
+  "name": "AcLoTeL Visuals",
+  "description": "Liquid-glass визуальный мод: HUD, ClickGUI (Right Shift), анимации и частицы. Логотип - аксолотль в ведре.",
+  "authors": ["AcLoTeL"],
+  "license": "MIT",
+  "icon": "assets/aclotelvisuals/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.aclotel.visuals.VisualsClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
